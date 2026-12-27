@@ -92,7 +92,7 @@ for l in [sit,pos,src,tal,zone,riz,mnt]:
 lg.setTitle('Légende'); lg.attemptMove(QgsLayoutPoint(200,18)); lay.addLayoutItem(lg)
 sb=QgsLayoutItemScaleBar(lay); sb.setLinkedMap(m); sb.setStyle('Single Box'); sb.setUnits(QgsUnitTypes.DistanceKilometers); sb.setNumberOfSegments(2); sb.setNumberOfSegmentsLeft(0); sb.setUnitsPerSegment(1); sb.setUnitLabel('km'); sb.setBackgroundEnabled(True); sb.setBackgroundColor(QColor(255,255,255,220)); sb.attemptMove(QgsLayoutPoint(200,128)); lay.addLayoutItem(sb)
 na=QgsLayoutItemLabel(lay); na.setText('N ↑'); na.setFont(QFont('DejaVu Sans',14,QFont.Bold)); na.attemptMove(QgsLayoutPoint(178,20)); na.attemptResize(QgsLayoutSize(14,9)); lay.addLayoutItem(na)
-cr=QgsLayoutItemLabel(lay); cr.setText('Projection UTM 38S (EPSG:32738). Sites : inventaire P1, lecture à l\'aveugle par deux lecteurs sur image Esri World Imagery (WorldView-3, 24/05/2025). Rizières : forêt aléatoire sur Sentinel-2 (2022-2025). Relief, talwegs et sources probables : Copernicus DEM GLO-30, analyse P2. Réalisation : Lou et Martin, Master 1 GMS, Aix-Marseille Université, décembre 2026.')
+cr=QgsLayoutItemLabel(lay); cr.setText('Projection UTM 38S (EPSG:32738). Sites : inventaire P1, lecture à l\'aveugle par deux lecteurs sur image Esri World Imagery (WorldView-3, 24/05/2025). Rizières : forêt aléatoire sur Sentinel-2 (2022-2025). Relief, talwegs et sources probables : Copernicus DEM GLO-30, analyse P2. Réalisation : Lou-Leila Moll et Martin Hoareau, Master 1 GMS, Aix-Marseille Université, décembre 2026.')
 cr.setFont(QFont('DejaVu Sans',7)); cr.attemptMove(QgsLayoutPoint(200,150)); cr.attemptResize(QgsLayoutSize(90,45)); lay.addLayoutItem(cr)
 P.layoutManager().addLayout(lay)
 ex=QgsLayoutExporter(lay)

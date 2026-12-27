@@ -1,7 +1,7 @@
 # Les sites à fossés autour de Malaza (Mahitsy, Madagascar) : eau, rizières et organisation du territoire
 
 Dossier de Master 1 Géomatique et modélisation spatiale (GMS), Aix-Marseille Université, décembre 2026.
-Partie 1 (télédétection) : Lou. Parties 2 (traitement des géodonnées) et 3 (connaissances géographiques) : Martin.
+Partie 1 (télédétection) : Lou-Leila Moll. Parties 2 (traitement des géodonnées) et 3 (connaissances géographiques) : Martin Hoareau.
 
 *English summary below.*
 
