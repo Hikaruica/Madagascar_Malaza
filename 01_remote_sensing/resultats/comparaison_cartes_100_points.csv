@@ -1,0 +1,5 @@
+﻿,surface de carte (ha),précision globale,précision rizière,rappel rizière
+RF optique seule (principale),195.7,0.951 [0.905 ; 0.990],0.865 [0.714 ; 0.984],0.889 [0.732 ; 1.000]
+règle de Xiao (≥ 1 image inondée),218.0,0.965 [0.922 ; 0.996],0.859 [0.693 ; 1.000],0.980 [0.936 ; 1.000]
+v3 (classe rizière),126.6,0.908 [0.852 ; 0.956],1.000 [1.000 ; 1.000],0.525 [0.328 ; 0.742]
+RF optique + radar (annexe),105.7,0.764 [0.695 ; 0.821],0.308 [0.155 ; 0.487],0.172 [0.093 ; 0.266]

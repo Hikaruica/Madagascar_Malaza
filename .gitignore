@@ -1,0 +1,27 @@
+# Images et rasters lourds : ne pas envoyer sur GitHub
+*.tif
+*.tiff
+*.jp2
+*.SAFE/
+*.zip
+*.rst
+*.rdc
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+# QGIS
+*.qgs~
+*.qgz~
+# Système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Exception : les petits rasters exportés de la P1 (moins de 5 Mo chacun), utiles à la P2
+!data/rasters_p1/*.tif
+
+# Étape B : fond haute résolution et calculs intermédiaires (lourds, recalculables)
+data/lourd/
+
+# Rendu SIG : petits rasters du projet QGIS
+!sig/rasters/*.tif
